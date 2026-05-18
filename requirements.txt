@@ -1,0 +1,11 @@
+tkinter
+filedialog
+messagebox
+customtkinter
+pyperclip
+sys
+os
+json
+platform
+datetime
+Path
